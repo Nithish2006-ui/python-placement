@@ -1,0 +1,73 @@
+Formula 
+Even ---> input % 2 ==0:
+Odd ---> input % 2 != 0:
+Prime ---> i**0.5+1
+Fabanocci ---> a,b=b,a+b
+
+
+
+1.Even or Odd
+2.Second largest element
+3.Factorial
+4.Fabanocci
+5.Prime number
+6.palidrome
+7.Revere the string
+8.Sum of digits
+9.Leaf year
+10.mini Calculate 
+11. Move all zeros to the end 
+
+
+
+
+
+INDIABIX
+1.Data types
+2.Variables
+3.Operators
+4.List-r
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
